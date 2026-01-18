@@ -1,0 +1,11 @@
+C:\Users\a.ciupa\zpi\ParcelManager\ParcelManager.Model\bin\Debug\net6.0\ParcelManager.Model.deps.json
+C:\Users\a.ciupa\zpi\ParcelManager\ParcelManager.Model\bin\Debug\net6.0\ParcelManager.Model.dll
+C:\Users\a.ciupa\zpi\ParcelManager\ParcelManager.Model\bin\Debug\net6.0\ParcelManager.Model.pdb
+C:\Users\a.ciupa\zpi\ParcelManager\ParcelManager.Model\obj\Debug\net6.0\ParcelManager.Model.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\a.ciupa\zpi\ParcelManager\ParcelManager.Model\obj\Debug\net6.0\ParcelManager.Model.AssemblyInfoInputs.cache
+C:\Users\a.ciupa\zpi\ParcelManager\ParcelManager.Model\obj\Debug\net6.0\ParcelManager.Model.AssemblyInfo.cs
+C:\Users\a.ciupa\zpi\ParcelManager\ParcelManager.Model\obj\Debug\net6.0\ParcelManager.Model.csproj.CoreCompileInputs.cache
+C:\Users\a.ciupa\zpi\ParcelManager\ParcelManager.Model\obj\Debug\net6.0\ParcelManager.Model.dll
+C:\Users\a.ciupa\zpi\ParcelManager\ParcelManager.Model\obj\Debug\net6.0\refint\ParcelManager.Model.dll
+C:\Users\a.ciupa\zpi\ParcelManager\ParcelManager.Model\obj\Debug\net6.0\ParcelManager.Model.pdb
+C:\Users\a.ciupa\zpi\ParcelManager\ParcelManager.Model\obj\Debug\net6.0\ref\ParcelManager.Model.dll

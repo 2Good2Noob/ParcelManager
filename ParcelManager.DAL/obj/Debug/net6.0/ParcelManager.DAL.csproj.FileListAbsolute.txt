@@ -1,0 +1,17 @@
+C:\Users\a.ciupa\zpi\ParcelManager\ParcelManager.DAL\bin\Debug\net6.0\ParcelManager.DAL.deps.json
+C:\Users\a.ciupa\zpi\ParcelManager\ParcelManager.DAL\bin\Debug\net6.0\ParcelManager.DAL.runtimeconfig.json
+C:\Users\a.ciupa\zpi\ParcelManager\ParcelManager.DAL\bin\Debug\net6.0\ParcelManager.DAL.dll
+C:\Users\a.ciupa\zpi\ParcelManager\ParcelManager.DAL\bin\Debug\net6.0\ParcelManager.DAL.pdb
+C:\Users\a.ciupa\zpi\ParcelManager\ParcelManager.DAL\bin\Debug\net6.0\ParcelManager.Model.dll
+C:\Users\a.ciupa\zpi\ParcelManager\ParcelManager.DAL\bin\Debug\net6.0\ParcelManager.Model.pdb
+C:\Users\a.ciupa\zpi\ParcelManager\ParcelManager.DAL\obj\Debug\net6.0\ParcelManager.DAL.csproj.AssemblyReference.cache
+C:\Users\a.ciupa\zpi\ParcelManager\ParcelManager.DAL\obj\Debug\net6.0\ParcelManager.DAL.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\a.ciupa\zpi\ParcelManager\ParcelManager.DAL\obj\Debug\net6.0\ParcelManager.DAL.AssemblyInfoInputs.cache
+C:\Users\a.ciupa\zpi\ParcelManager\ParcelManager.DAL\obj\Debug\net6.0\ParcelManager.DAL.AssemblyInfo.cs
+C:\Users\a.ciupa\zpi\ParcelManager\ParcelManager.DAL\obj\Debug\net6.0\ParcelManager.DAL.csproj.CoreCompileInputs.cache
+C:\Users\a.ciupa\zpi\ParcelManager\ParcelManager.DAL\obj\Debug\net6.0\ParcelMa.E65F140A.Up2Date
+C:\Users\a.ciupa\zpi\ParcelManager\ParcelManager.DAL\obj\Debug\net6.0\ParcelManager.DAL.dll
+C:\Users\a.ciupa\zpi\ParcelManager\ParcelManager.DAL\obj\Debug\net6.0\refint\ParcelManager.DAL.dll
+C:\Users\a.ciupa\zpi\ParcelManager\ParcelManager.DAL\obj\Debug\net6.0\ParcelManager.DAL.pdb
+C:\Users\a.ciupa\zpi\ParcelManager\ParcelManager.DAL\obj\Debug\net6.0\ParcelManager.DAL.genruntimeconfig.cache
+C:\Users\a.ciupa\zpi\ParcelManager\ParcelManager.DAL\obj\Debug\net6.0\ref\ParcelManager.DAL.dll

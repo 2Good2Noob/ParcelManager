@@ -1,0 +1,15 @@
+C:\users\a.ciupa\zpi\ParcelManager\ParcelManager.ViewModels\bin\Debug\net6.0\ParcelManager.ViewModels.deps.json
+C:\Users\a.ciupa\zpi\ParcelManager\ParcelManager.ViewModels\bin\Debug\net6.0\ParcelManager.ViewModels.dll
+C:\Users\a.ciupa\zpi\ParcelManager\ParcelManager.ViewModels\bin\Debug\net6.0\ParcelManager.ViewModels.pdb
+C:\Users\a.ciupa\zpi\ParcelManager\ParcelManager.ViewModels\bin\Debug\net6.0\ParcelManager.Model.dll
+C:\Users\a.ciupa\zpi\ParcelManager\ParcelManager.ViewModels\bin\Debug\net6.0\ParcelManager.Model.pdb
+C:\Users\a.ciupa\zpi\ParcelManager\ParcelManager.ViewModels\obj\Debug\net6.0\ParcelManager.ViewModels.csproj.AssemblyReference.cache
+C:\Users\a.ciupa\zpi\ParcelManager\ParcelManager.ViewModels\obj\Debug\net6.0\ParcelManager.ViewModels.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\a.ciupa\zpi\ParcelManager\ParcelManager.ViewModels\obj\Debug\net6.0\ParcelManager.ViewModels.AssemblyInfoInputs.cache
+C:\Users\a.ciupa\zpi\ParcelManager\ParcelManager.ViewModels\obj\Debug\net6.0\ParcelManager.ViewModels.AssemblyInfo.cs
+C:\Users\a.ciupa\zpi\ParcelManager\ParcelManager.ViewModels\obj\Debug\net6.0\ParcelManager.ViewModels.csproj.CoreCompileInputs.cache
+C:\users\a.ciupa\zpi\ParcelManager\ParcelManager.ViewModels\obj\Debug\net6.0\ParcelMa.370E7571.Up2Date
+C:\Users\a.ciupa\zpi\ParcelManager\ParcelManager.ViewModels\obj\Debug\net6.0\ParcelManager.ViewModels.dll
+C:\Users\a.ciupa\zpi\ParcelManager\ParcelManager.ViewModels\obj\Debug\net6.0\refint\ParcelManager.ViewModels.dll
+C:\Users\a.ciupa\zpi\ParcelManager\ParcelManager.ViewModels\obj\Debug\net6.0\ParcelManager.ViewModels.pdb
+C:\users\a.ciupa\zpi\ParcelManager\ParcelManager.ViewModels\obj\Debug\net6.0\ref\ParcelManager.ViewModels.dll
